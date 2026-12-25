@@ -115,6 +115,7 @@ h1 {
 }
 h2, h3 { font-weight: 650; }
 h2, h3 { font-size: 24px; line-height: 1.25; }
+.triage-prompt { font-weight: 400; }
 .log-switch {
   min-height: 44px;
   padding: 0;
@@ -134,7 +135,7 @@ h2, h3 { font-size: 24px; line-height: 1.25; }
   --hole: 29px;
   position: relative;
   min-height: calc(var(--row) * 5 + 2px);
-  padding: 0 54px;
+  padding: 0 38px;
   border-block: 1px solid var(--perforation);
   background: repeating-linear-gradient(var(--stripe) 0 var(--row), var(--paper) var(--row) calc(var(--row) * 2));
 }
@@ -152,7 +153,7 @@ h2, h3 { font-size: 24px; line-height: 1.25; }
   align-items: center;
   width: 100%;
   height: var(--row);
-  padding: 0;
+  padding: 0 16px;
   border: 0;
   background: none;
   color: inherit;
@@ -161,12 +162,14 @@ h2, h3 { font-size: 24px; line-height: 1.25; }
   font-stretch: 75%;
 }
 button.log-row { cursor: pointer; }
-button.log-row:hover .log-text { text-decoration: underline; text-decoration-color: var(--link); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+button.log-row:hover { background: color-mix(in srgb, var(--link) 8%, transparent); }
 button.log-row:focus-visible { outline-offset: -3px; }
 .log-n, .log-time { flex: none; color: var(--faded); }
 .log-n { width: 44px; }
 .log-time { width: 120px; }
 .log-text { position: relative; min-width: 0; overflow-wrap: anywhere; }
+.is-picked .log-n { color: var(--ink); font-weight: 700; }
+.is-picked .log-text { text-decoration: line-through; text-decoration-thickness: 2px; }
 /* Without JavaScript the cause is marked in CSS. */
 .is-cause span.log-row .log-text { outline: 3px solid var(--red); outline-offset: 6px; border-radius: 999px; }
 .pencil { position: absolute; left: -18px; top: -11px; overflow: visible; pointer-events: none; }
@@ -184,6 +187,7 @@ button.log-row:focus-visible { outline-offset: -3px; }
 .verdict-text strong { color: var(--red); font-weight: 700; }
 .verdict-miss { display: block; margin-bottom: 8px; }
 .verdict-source { grid-column: 8 / -1; }
+.is-waiting .verdict-source { visibility: hidden; }
 
 /* Build Failure Analyzer */
 .analyzer { margin-top: 128px; padding-bottom: 120px; }
@@ -194,11 +198,12 @@ button.log-row:focus-visible { outline-offset: -3px; }
   line-height: 1;
   letter-spacing: -0.02em;
 }
-.analyzer > .intro { max-width: 34em; margin-top: 20px; }
+.analyzer > .intro { max-width: 32em; margin-top: 20px; }
 .analyzer h3 { margin-bottom: 12px; }
-.analyzer p { max-width: 36em; }
+.analyzer p, .analyzer figcaption { max-width: 35em; }
 
 .diagram { margin-top: 64px; }
+.diagram figcaption { margin-bottom: 40px; }
 .flow { display: block; width: 100%; height: auto; }
 .flow-tall { display: none; }
 .flow path { fill: none; }
@@ -209,25 +214,23 @@ button.log-row:focus-visible { outline-offset: -3px; }
 .flow-t { font: 650 17px "Archivo", Arial, sans-serif; fill: var(--ink); }
 .flow-s { font: 400 15px "Archivo", Arial, sans-serif; fill: var(--faded); }
 
-.reasoning { margin-top: 96px; }
-.problem { grid-column: 1 / span 5; }
-.approach { grid-column: 7 / -1; }
-
-.outcome { margin-top: 96px; }
-.analyzer .proof {
-  max-width: 15em;
-  margin-bottom: 20px;
-  font-size: 60px;
+.outcome { margin-top: 96px; align-items: end; row-gap: 24px; }
+.analyzer .proof-number {
+  grid-column: 1 / span 7;
+  font-size: clamp(72px, 11.2vw, 158px);
   font-weight: 700;
-  font-stretch: 82%;
-  line-height: 1.02;
-  letter-spacing: -0.02em;
-  text-wrap: balance;
+  font-stretch: 78%;
+  line-height: 0.8;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
 }
+.proof-text { grid-column: 8 / -1; }
+.analyzer .proof-claim { margin-bottom: 12px; font-size: 24px; font-weight: 650; line-height: 1.25; }
 
-.shortfall { margin-top: 96px; align-items: start; row-gap: 32px; }
-.shortfall-text { grid-column: 1 / span 5; }
-.shortfall-cases { grid-column: 7 / -1; }
+.reasoning { margin-top: 120px; align-items: start; row-gap: 56px; }
+.approach { grid-column: 1 / span 6; }
+.shortfall { grid-column: 8 / -1; }
+.shortfall-cases { margin-top: 28px; }
 .cases { display: block; width: 100%; max-width: 444px; height: auto; }
 .case-pass { fill: var(--ink); }
 .case-miss { fill: none; stroke: var(--ink); stroke-width: 1.5; }
@@ -236,7 +239,7 @@ button.log-row:focus-visible { outline-offset: -3px; }
 .key-pass { background: var(--ink); }
 .key-miss { margin-left: 16px; }
 
-.closing { margin-top: 64px; }
+.closing { margin-top: 60px; }
 .closing p + p { margin-top: 12px; color: var(--faded); }
 
 /* Text inside the wide diagram shrinks with it, so enlarge it to stay at 15px or more. */
@@ -247,7 +250,7 @@ button.log-row:focus-visible { outline-offset: -3px; }
 }
 @media (max-width: 1100px) {
   .flow-wide .flow-t { font-size: 22px; }
-  .flow-wide .flow-s { font-size: 20px; transform: translateY(5px); }
+  .flow-wide .flow-s { font-size: 20.2px; transform: translateY(5px); }
 }
 @media (max-width: 960px) {
   .flow-wide { display: none; }
@@ -256,23 +259,30 @@ button.log-row:focus-visible { outline-offset: -3px; }
   .flow-tall .flow-s { font-size: 16px; }
   .flow-tall .flow-settled, .flow-tall .flow-onward { stroke-width: 0.9; }
   .hero-intro .intro, .hero-links, .verdict-answer, .verdict-source,
-  .problem, .approach, .shortfall-text, .shortfall-cases { grid-column: 1 / -1; }
+  .analyzer .proof-number, .proof-text, .approach, .shortfall { grid-column: 1 / -1; }
   .hero-intro { row-gap: 12px; }
   .hero-links { margin-bottom: 0; }
   .verdict { row-gap: 12px; }
-  .approach { margin-top: 48px; }
   .analyzer { margin-top: 96px; }
+}
+@media (min-width: 600px) and (max-width: 960px) {
+  .diagram { display: grid; grid-template-columns: minmax(0, 400px) minmax(200px, 1fr); column-gap: 40px; align-items: end; }
+  .diagram figcaption { grid-area: 1 / 2; margin: 0; }
+  .flow-tall { grid-area: 1 / 1; }
 }
 @media (max-width: 760px) {
   :root { --gutter: 20px; }
-  .log { padding: 0 10px 0 6px; }
+  .log { padding: 0; }
+  .log-row { padding: 0 10px 0 6px; }
   .log::before, .log::after, .log-time { display: none; }
   .log-row { font-size: 15px; }
   .log-n { width: 30px; }
   .analyzer h2 { font-size: 42px; }
-  .analyzer .proof { font-size: 42px; }
 }
 @media (max-width: 480px) {
+  .hero-links { column-gap: 20px; }
+  .hero-links a { font-size: 19px; }
+  .analyzer h2 { font-size: 38px; }
   .log-row { font-size: 13px; }
   .site-header li a { justify-content: flex-start; }
 }

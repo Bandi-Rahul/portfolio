@@ -7,6 +7,11 @@
   const output = triage.querySelector('.verdict-text');
   const toggle = triage.querySelector('.log-switch');
 
+  const prompt = document.createElement('span');
+  prompt.className = 'triage-prompt';
+  prompt.textContent = 'Pick one.';
+  triage.querySelector('h2').append(' ', prompt);
+
   const logs = [
     {
       cause: 2,
@@ -92,6 +97,14 @@
   function choose(index) {
     const log = logs[current];
     answered = true;
+    triage.classList.remove('is-waiting');
+    list.querySelector('.is-picked')?.classList.remove('is-picked');
+    list.querySelector('.log-picked-note')?.remove();
+    if (index !== log.cause) {
+      const item = list.children[index];
+      item.classList.add('is-picked');
+      item.firstElementChild.append(element('span', 'log-picked-note visually-hidden', 'Your pick'));
+    }
     output.replaceChildren(...verdict(log, log.lines[index][2]));
     document.fonts.ready.then(() => {
       if (answered) circle(causeText(), !reducedMotion.matches);
@@ -100,6 +113,7 @@
 
   function show() {
     answered = false;
+    triage.classList.add('is-waiting');
     list.replaceChildren(...logs[current].lines.map(([time, text], index) => {
       const button = element('button', 'log-row');
       button.type = 'button';
@@ -113,7 +127,7 @@
       item.append(button);
       return item;
     }));
-    output.replaceChildren(element('span', 'verdict-hint', 'Pick a line.'));
+    output.replaceChildren();
   }
 
   toggle.addEventListener('click', () => {
