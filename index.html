@@ -72,7 +72,7 @@
     <section class="hero page" aria-labelledby="hero-title">
       <h1 id="hero-title">I find out why builds break.</h1>
       <div class="hero-intro grid">
-        <p class="intro">I’m a Staff Software Technician on the Build, Test &amp;&nbsp;Release team at NI (Emerson) in Bengaluru. I lead the system that reads our failed CI builds and names the change that probably caused them.</p>
+        <p class="intro">I’m a Staff Software Technician on the Build, Test&nbsp;&amp;&nbsp;Release team at NI (Emerson) in Bengaluru. I lead the system that reads our failed CI builds and names the change that probably caused them.</p>
         <ul class="hero-links">
           <li><a href="Rahul_Bandi_Resume.pdf">Resume (PDF)</a></li>
           <li><a href="https://github.com/Bandi-Rahul" rel="me">GitHub</a></li>
@@ -157,33 +157,32 @@
       </dl>
     </section>
 
-    <section class="dashboards page" aria-labelledby="dashboards-title">
+    <section class="dashboards page grid" aria-labelledby="dashboards-title">
       <h2 class="title" id="dashboards-title">CI dashboard tools</h2>
-      <p class="dashboards-lead">About 350 engineer-hours saved per release cycle.</p>
-      <div class="grid">
-        <p class="dashboards-text">I wrote Python and Selenium tools that replaced a daily round of manual dashboard checks and flagged CI test events that had stalled. The code is internal to NI, but there are small public versions of both.</p>
-        <ul class="dashboards-links">
-          <li><a href="https://github.com/Bandi-Rahul/ci-dashboard-report">ci-dashboard-report on GitHub</a></li>
-          <li><a href="https://github.com/Bandi-Rahul/stale-event-detector">stale-event-detector on GitHub</a></li>
-        </ul>
-      </div>
+      <p class="dashboards-lead">About 350 <span class="nowrap">engineer-hours</span> saved per release cycle.</p>
+      <p class="dashboards-text">I wrote Python and Selenium tools that replaced a daily round of manual dashboard checks and flagged CI test events that had stalled. The code is internal to NI, but there are small public versions of both.</p>
+            <ul class="link-row dashboards-links">
+        <li><a href="https://github.com/Bandi-Rahul/ci-dashboard-report">ci-dashboard-report on GitHub</a></li>
+        <li><a href="https://github.com/Bandi-Rahul/stale-event-detector">stale-event-detector on GitHub</a></li>
+      </ul>
     </section>
 
     <section class="review page" aria-labelledby="review-title">
       <h2 class="title" id="review-title">Infrastructure Failure Review Agent</h2>
       <p class="review-status">2026, in review</p>
-      <div class="grid">
-        <div class="review-text">
-          <p>An AI reviewer reads the build-failure report and writes up the infrastructure problems. Two runs on the same report can disagree, so I moved the important rule out of the prompt and into code.</p>
-          <p>The model can still add rarer failures, and every finding links back to its builds.</p>
-        </div>
-        <p class="review-rule">Any cause that hits five or more builds must be reported.</p>
+      <p class="review-rule">Any cause that hits five or more builds must be reported.</p>
+      <div class="review-text grid">
+        <p class="review-before">An AI reviewer reads the build-failure report and writes up the infrastructure problems. Two runs on the same report can disagree, so I moved that rule out of the prompt and into code.</p>
+        <p class="review-after">The model can still add rarer failures, and every finding links back to its builds.</p>
       </div>
     </section>
 
     <section class="things page" aria-labelledby="things-title">
       <h2 class="title" id="things-title">Things I made</h2>
-      <img class="cansat-drawing" src="assets/cansat.webp" width="1222" height="270" loading="lazy" decoding="async" alt="Exploded drawing of the CanSat: the frame, battery, perforated can, circuit boards, end cap and screws laid out in a row">
+      <picture>
+        <source media="(max-width: 600px)" srcset="assets/cansat-narrow.webp" width="702" height="361">
+        <img class="cansat-drawing" src="assets/cansat.webp" width="1222" height="253" loading="lazy" decoding="async" alt="Exploded drawing of the CanSat: the frame, battery, perforated can, circuit boards, end cap and screws laid out in a row">
+      </picture>
       <div class="things-pair grid">
         <section class="cansat">
           <h3>CanSat</h3>
@@ -208,7 +207,7 @@
     <section class="about page grid" id="about" aria-labelledby="about-title">
       <div class="about-text">
         <h2 class="title" id="about-title">About</h2>
-        <p>In July 2024 I joined NI’s Build, Test &amp;&nbsp;Release team, where the job is keeping the CI that ships hardware drivers healthy.</p>
+        <p>In July 2024 I joined NI’s Build, Test&nbsp;&amp;&nbsp;Release team, where the job is keeping the CI that ships hardware drivers healthy.</p>
         <p>I like the debugging: reading a failure, working out what actually broke, and then making sure nobody has to do that by hand a second time.</p>
         <p>Now I’m studying AI &amp; ML at BITS Pilani while working full-time, and the Build Failure Analyzer is where the two meet.</p>
       </div>
@@ -234,7 +233,7 @@
           </div>
         </li>
       </ol>
-      <h2 class="education-title">Education</h2>
+      <h2 class="title education-title">Education</h2>
       <ol class="ledger">
         <li class="grid">
           <p class="when">July 2025 to now</p>

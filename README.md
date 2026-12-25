@@ -19,7 +19,7 @@ Then open <http://localhost:4173>. Any static file server works.
 | `script.js` | The "Which line broke this build?" exercise, including both logs |
 | `assets/fonts/` | Self-hosted Archivo and Martian Mono (latin subset, woff2) and their licences |
 | `assets/certificates/` | Certificates. The page links the R&D award and the two CanSat ones |
-| `assets/cansat.webp` | CanSat drawing |
+| `assets/cansat*.webp` | CanSat drawing, wide and phone versions |
 | `assets/og.png` | 1200x630 social preview image |
 | `Rahul_Bandi_Resume.pdf` | Resume linked from the hero and contact sections |
 | `robots.txt`, `sitemap.xml` | Crawler files. Update `lastmod` in the sitemap when the content changes |
