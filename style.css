@@ -366,6 +366,9 @@ h3 { margin-bottom: 8px; }
   .review-rule { font-size: 26px; }
   .cansat-drawing { margin-top: 24px; }
 }
+@media (max-width: 359px) {
+  .flow-tall .flow-t, .flow-tall .flow-s { font-size: 18.3px; }
+}
 @media (max-width: 480px) {
   .site-footer p:last-child { margin-left: 0; }
   .feeds-record div { grid-template-columns: minmax(0, 1fr); row-gap: 4px; }
