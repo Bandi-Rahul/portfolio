@@ -5,8 +5,8 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rahul Bandi - LLM agents for CI, build &amp; release engineering</title>
-  <meta name="description" content="Rahul Bandi, Staff Software Technician at NI (Emerson). Builds LLM agents and automation that explain why CI builds fail. Bengaluru, India.">
+  <title>Rahul Bandi - CI, build and release engineering</title>
+  <meta name="description" content="I find out why builds break. Staff Software Technician at NI (Emerson) in Bengaluru, leading the system that reads failed CI builds.">
   <meta name="author" content="Rahul Bandi">
   <link rel="canonical" href="https://rahulbandi.com/">
   <meta name="color-scheme" content="light">
@@ -14,16 +14,16 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rahul Bandi">
-  <meta property="og:title" content="Rahul Bandi - LLM agents for CI, build &amp; release engineering">
-  <meta property="og:description" content="Staff Software Technician at NI (Emerson). I build the tooling that explains why builds break.">
+  <meta property="og:title" content="Rahul Bandi - CI, build and release engineering">
+  <meta property="og:description" content="I find out why builds break. Staff Software Technician at NI (Emerson) in Bengaluru, leading the system that reads failed CI builds.">
   <meta property="og:url" content="https://rahulbandi.com/">
   <meta property="og:image" content="https://rahulbandi.com/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Rahul Bandi - I build the tooling that explains why builds break.">
+  <meta property="og:image:alt" content="I find out why builds break. Below it, a build log with the line that caused the failure circled in red pencil.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Rahul Bandi - LLM agents for CI, build &amp; release engineering">
-  <meta name="twitter:description" content="Staff Software Technician at NI (Emerson). I build the tooling that explains why builds break.">
+  <meta name="twitter:title" content="Rahul Bandi - CI, build and release engineering">
+  <meta name="twitter:description" content="I find out why builds break. Staff Software Technician at NI (Emerson) in Bengaluru, leading the system that reads failed CI builds.">
   <meta name="twitter:image" content="https://rahulbandi.com/assets/og.png">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -41,7 +41,7 @@
     "url": "https://rahulbandi.com/",
     "image": "https://rahulbandi.com/assets/rahul.webp",
     "jobTitle": "Staff Software Technician",
-    "description": "Builds LLM agents and automation that explain why CI builds fail.",
+    "description": "Finds out why CI builds break, using LLM agents and automation.",
     "knowsAbout": ["Build and release engineering", "CI/CD", "LLM agents", "Azure DevOps", "Python"],
     "worksFor": { "@type": "Organization", "name": "National Instruments (Emerson)" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "BITS Pilani" },
@@ -120,7 +120,7 @@
         <p class="proof-number">525 of 573</p>
         <div class="proof-text">
           <p class="proof-claim">bug calls were confirmed by the people who triage them. That’s 92%.</p>
-          <p>It has analyzed 1,350+ failed builds across 600+ work items and saves about 10 to 15 minutes of manual triage per failure. It also won an R&amp;D Excellence Award in Emerson’s 2026 R&amp;D Global Awards.</p>
+          <p>It has analyzed 1,350+ failed builds across 600+ work items and saves about 10 to 15 minutes of manual triage per failure. It also won an <a href="assets/certificates/rd-excellence-2026.jpg">R&amp;D Excellence Award<span class="visually-hidden"> certificate</span></a> in Emerson’s 2026 R&amp;D Global Awards.</p>
         </div>
       </section>
 
@@ -144,6 +144,131 @@
         <p>Built with Python, the Azure DevOps REST API, the GitHub Copilot SDK, SQLite, pytest and Poetry.</p>
       </div>
     </article>
+
+    <section class="feeds page grid" aria-labelledby="feeds-title">
+      <div class="feeds-intro">
+        <h2 class="title" id="feeds-title">Linux feed publishing</h2>
+        <p>Publishing a Linux package feed used to be a long manual checklist. I turned it into one Azure DevOps pipeline that handles the whole run, including the CDN cache purge and SHA256 checks.</p>
+      </div>
+      <dl class="feeds-record">
+        <div><dt>200+</dt><dd>feeds published through it</dd></div>
+        <div><dt>3 to 4 hours</dt><dd>of manual work saved on each release</dd></div>
+        <div><dt>All</dt><dd>of NI’s Linux feeds are published this way. The Penang site uses it too.</dd></div>
+      </dl>
+    </section>
+
+    <section class="dashboards page" aria-labelledby="dashboards-title">
+      <h2 class="title" id="dashboards-title">CI dashboard tools</h2>
+      <p class="dashboards-lead">About 350 engineer-hours saved per release cycle.</p>
+      <div class="grid">
+        <p class="dashboards-text">I wrote Python and Selenium tools that replaced a daily round of manual dashboard checks and flagged CI test events that had stalled. The code is internal to NI, but there are small public versions of both.</p>
+        <ul class="dashboards-links">
+          <li><a href="https://github.com/Bandi-Rahul/ci-dashboard-report">ci-dashboard-report on GitHub</a></li>
+          <li><a href="https://github.com/Bandi-Rahul/stale-event-detector">stale-event-detector on GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="review page" aria-labelledby="review-title">
+      <h2 class="title" id="review-title">Infrastructure Failure Review Agent</h2>
+      <p class="review-status">2026, in review</p>
+      <div class="grid">
+        <div class="review-text">
+          <p>An AI reviewer reads the build-failure report and writes up the infrastructure problems. Two runs on the same report can disagree, so I moved the important rule out of the prompt and into code.</p>
+          <p>The model can still add rarer failures, and every finding links back to its builds.</p>
+        </div>
+        <p class="review-rule">Any cause that hits five or more builds must be reported.</p>
+      </div>
+    </section>
+
+    <section class="things page" aria-labelledby="things-title">
+      <h2 class="title" id="things-title">Things I made</h2>
+      <img class="cansat-drawing" src="assets/cansat.webp" width="1222" height="270" loading="lazy" decoding="async" alt="Exploded drawing of the CanSat: the frame, battery, perforated can, circuit boards, end cap and screws laid out in a row">
+      <div class="things-pair grid">
+        <section class="cansat">
+          <h3>CanSat</h3>
+          <p>A satellite the size of a drinks can. It sent GPS and gas readings over LoRa radio on the way down. Built for the IEEE Brixia European and DSU CanSat competitions.</p>
+          <ul class="link-row">
+            <li><a href="https://github.com/Bandi-Rahul/cansat">CanSat on GitHub</a></li>
+            <li><a href="assets/certificates/ieee-brixia-cansat.pdf">IEEE Brixia certificate</a></li>
+            <li><a href="assets/certificates/dsu-cansat.pdf">DSU certificate</a></li>
+          </ul>
+        </section>
+        <section class="gesture">
+          <h3>Hand gesture recognition</h3>
+          <p>I captured my own dataset, pulled 21 hand landmarks per frame with MediaPipe, and trained a Random Forest to read gestures live from a webcam. My first hands-on ML project.</p>
+          <ul class="link-row">
+            <li><a href="https://github.com/Bandi-Rahul/gesture-recognition">gesture-recognition on GitHub</a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="gitlift"><strong>GitLift</strong> is a Chrome extension that pushes my accepted LeetCode, GeeksforGeeks and HackerRank solutions to GitHub. <a href="https://github.com/Bandi-Rahul/gitlift">GitLift on GitHub</a></p>
+    </section>
+
+    <section class="about page grid" id="about" aria-labelledby="about-title">
+      <div class="about-text">
+        <h2 class="title" id="about-title">About</h2>
+        <p>In July 2024 I joined NI’s Build, Test &amp;&nbsp;Release team, where the job is keeping the CI that ships hardware drivers healthy.</p>
+        <p>I like the debugging: reading a failure, working out what actually broke, and then making sure nobody has to do that by hand a second time.</p>
+        <p>Now I’m studying AI &amp; ML at BITS Pilani while working full-time, and the Build Failure Analyzer is where the two meet.</p>
+      </div>
+      <img class="portrait" src="assets/rahul.webp" width="480" height="600" loading="lazy" decoding="async" alt="Rahul Bandi laughing, wearing glasses and a black shirt, sitting on a lawn">
+    </section>
+
+    <section class="experience page" id="experience" aria-labelledby="experience-title">
+      <h2 class="title" id="experience-title">Experience</h2>
+      <p class="employer">National Instruments (Emerson), Bengaluru</p>
+      <ol class="ledger">
+        <li class="grid">
+          <p class="when">October 2026 to now</p>
+          <div class="what">
+            <h3>Staff Software Technician</h3>
+            <p>Build and release for 65+ drivers within a 27-person team, and mentoring newer teammates on CI failures.</p>
+          </div>
+        </li>
+        <li class="grid">
+          <p class="when">July 2024 to September 2026</p>
+          <div class="what">
+            <h3>Software Technician</h3>
+            <p>Traced CI failures from a flaky FlashCache unit test to an SBOM artifact name collision and a build-tool EOF bug.</p>
+          </div>
+        </li>
+      </ol>
+      <h2 class="education-title">Education</h2>
+      <ol class="ledger">
+        <li class="grid">
+          <p class="when">July 2025 to now</p>
+          <div class="what">
+            <h3>B.Tech in AI &amp; ML, BITS Pilani</h3>
+            <p>Part-time, alongside work.</p>
+          </div>
+        </li>
+        <li class="grid">
+          <p class="when">2021 to 2024</p>
+          <div class="what">
+            <h3>Diploma in Computer Engineering and Information Technology, NTTF</h3>
+            <p>Grade 9.07/10.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="contact page" id="contact" aria-labelledby="contact-title">
+      <h2 class="visually-hidden" id="contact-title">Contact</h2>
+      <p class="contact-lead">If you’re hiring for ML engineering, build and release or DevOps, or you just want to talk about CI, write to me.</p>
+      <p><a class="contact-email" href="mailto:rahulbandi568@gmail.com">rahulbandi568@gmail.com</a></p>
+      <ul class="link-row">
+        <li><a href="https://www.linkedin.com/in/rahul-bandi-479272272/" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/Bandi-Rahul" rel="me">GitHub</a></li>
+        <li><a href="Rahul_Bandi_Resume.pdf">Resume (PDF)</a></li>
+      </ul>
+    </section>
   </main>
+
+  <footer class="site-footer page">
+    <p>© 2026 Rahul Bandi</p>
+    <p>Updated December 2026</p>
+    <p><a href="https://www.instagram.com/rahul._.bandi_/">Instagram</a></p>
+  </footer>
 </body>
 </html>

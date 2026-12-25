@@ -190,7 +190,7 @@ button.log-row:focus-visible { outline-offset: -3px; }
 .is-waiting .verdict-source { visibility: hidden; }
 
 /* Build Failure Analyzer */
-.analyzer { margin-top: 128px; padding-bottom: 120px; }
+.analyzer { margin-top: 128px; }
 .analyzer h2 {
   font-size: 60px;
   font-weight: 700;
@@ -242,6 +242,74 @@ button.log-row:focus-visible { outline-offset: -3px; }
 .closing { margin-top: 60px; }
 .closing p + p { margin-top: 12px; color: var(--faded); }
 
+/* Smaller pieces of work, each laid out its own way */
+.title { font-size: 40px; font-weight: 700; font-stretch: 82%; line-height: 1.05; letter-spacing: -0.02em; }
+h3 { margin-bottom: 8px; }
+
+.feeds { margin-top: 136px; align-items: start; row-gap: 32px; }
+.feeds-intro { grid-column: 1 / span 5; }
+.feeds-intro p { margin-top: 16px; }
+.feeds-record { grid-column: 7 / -1; margin: 0; }
+.feeds-record div { display: grid; grid-template-columns: 180px minmax(0, 1fr); column-gap: 24px; align-items: baseline; padding-block: 16px; border-top: 1px solid var(--ink); }
+.feeds-record div:last-child { border-bottom: 1px solid var(--ink); }
+.feeds-record dt { font-size: 32px; font-weight: 700; font-stretch: 82%; line-height: 1.1; }
+.feeds-record dd { margin: 0; }
+
+.dashboards { margin-top: 112px; }
+.dashboards-lead { max-width: 20em; margin-top: 16px; font-size: 48px; font-weight: 700; font-stretch: 82%; line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
+.dashboards .grid { margin-top: 24px; align-items: start; }
+.dashboards-text { grid-column: 1 / span 6; max-width: 35em; }
+.dashboards-links { grid-column: 8 / -1; }
+.dashboards-links a, .link-row a { display: inline-flex; align-items: center; min-height: 44px; }
+
+.review { margin-top: 112px; }
+.review-status { margin-top: 4px; color: var(--faded); font-size: 15px; }
+.review .grid { margin-top: 20px; align-items: start; row-gap: 24px; }
+.review-text { grid-column: 1 / span 6; }
+.review-text p { max-width: 35em; }
+.review-text p + p { margin-top: 12px; }
+.review-rule { grid-column: 8 / -1; font-size: 32px; font-weight: 650; line-height: 1.2; text-wrap: balance; }
+
+/* Things I made */
+.things { margin-top: 136px; }
+.cansat-drawing { display: block; width: 100%; max-width: 1222px; height: auto; margin-top: 32px; }
+.things-pair { margin-top: 32px; align-items: start; row-gap: 40px; }
+.cansat { grid-column: 1 / span 6; }
+.gesture { grid-column: 8 / -1; }
+.link-row { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: 4px; }
+.gitlift { margin-top: 48px; }
+.gitlift a { white-space: nowrap; }
+
+/* About, experience, contact */
+.about { margin-top: 136px; align-items: center; row-gap: 32px; }
+.about-text { grid-column: 1 / span 6; }
+.about-text h2 { margin-bottom: 24px; }
+.about-text p { max-width: 35em; }
+.about-text p + p { margin-top: 16px; }
+.portrait { grid-column: 8 / -1; display: block; width: 100%; max-width: 480px; height: auto; }
+
+.experience { margin-top: 112px; }
+.employer { margin-top: 8px; margin-bottom: 20px; color: var(--faded); }
+.ledger li { padding-block: 20px; border-top: 1px solid var(--perforation); }
+.ledger li:last-child { border-bottom: 1px solid var(--perforation); }
+.when { grid-column: 1 / span 3; color: var(--faded); font-size: 15px; line-height: 1.9; }
+.what { grid-column: 4 / -1; }
+.what h3 { margin-bottom: 4px; font-size: 18px; line-height: 1.55; }
+.what p { max-width: 35em; }
+.education-title { margin-top: 56px; margin-bottom: 20px; }
+
+.contact { margin-top: 136px; }
+.contact-lead { max-width: 30em; font-size: 24px; line-height: 1.35; }
+.contact-email { display: inline-block; margin-top: 16px; font-size: clamp(25px, 6vw, 76px); font-weight: 700; font-stretch: 78%; line-height: 1.2; letter-spacing: -0.02em; }
+.site-footer { display: flex; flex-wrap: wrap; align-items: center; column-gap: 32px; margin-top: 96px; padding-bottom: 32px; color: var(--faded); font-size: 15px; }
+.site-footer p:last-child { margin-left: auto; }
+.site-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* 404 */
+.lost h1 { margin-top: 48px; }
+.lost .intro { max-width: 32em; margin-top: 32px; }
+.lost .log { min-height: 0; margin-block: 40px 24px; }
+
 /* Text inside the wide diagram shrinks with it, so enlarge it to stay at 15px or more. */
 @media (max-width: 1259px) {
   .flow-wide .flow-t { font-size: 19.5px; }
@@ -259,11 +327,16 @@ button.log-row:focus-visible { outline-offset: -3px; }
   .flow-tall .flow-s { font-size: 16px; }
   .flow-tall .flow-settled, .flow-tall .flow-onward { stroke-width: 0.9; }
   .hero-intro .intro, .hero-links, .verdict-answer, .verdict-source,
-  .analyzer .proof-number, .proof-text, .approach, .shortfall { grid-column: 1 / -1; }
+  .analyzer .proof-number, .proof-text, .approach, .shortfall,
+  .feeds-intro, .feeds-record, .dashboards-text, .dashboards-links, .review-text, .review-rule,
+  .cansat, .gesture, .about-text, .portrait, .when, .what { grid-column: 1 / -1; }
+  .dashboards-links { margin-top: 12px; }
   .hero-intro { row-gap: 12px; }
   .hero-links { margin-bottom: 0; }
   .verdict { row-gap: 12px; }
   .analyzer { margin-top: 96px; }
+  .feeds, .things, .about, .contact { margin-top: 96px; }
+  .dashboards, .review, .experience { margin-top: 80px; }
 }
 @media (min-width: 600px) and (max-width: 960px) {
   .diagram { display: grid; grid-template-columns: minmax(0, 400px) minmax(200px, 1fr); column-gap: 40px; align-items: end; }
@@ -278,8 +351,12 @@ button.log-row:focus-visible { outline-offset: -3px; }
   .log-row { font-size: 15px; }
   .log-n { width: 30px; }
   .analyzer h2 { font-size: 42px; }
+  .title { font-size: 32px; }
+  .dashboards-lead { font-size: 34px; }
+  .review-rule { font-size: 26px; }
 }
 @media (max-width: 480px) {
+  .feeds-record div { grid-template-columns: minmax(0, 1fr); row-gap: 4px; }
   .hero-links { column-gap: 20px; }
   .hero-links a { font-size: 19px; }
   .analyzer h2 { font-size: 38px; }
@@ -288,4 +365,40 @@ button.log-row:focus-visible { outline-offset: -3px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .pencil.is-drawing path { animation: none; stroke-dasharray: none; }
+}
+
+@media print {
+  @page { margin: 14mm; }
+  :root { --gutter: 0px; }
+  body { font-size: 10pt; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .skip-link, .site-header nav, .triage { display: none; }
+  .site-header { padding: 0; }
+  .hero { padding-top: 0; }
+  h1 { font-size: 34pt; }
+  .hero-intro { margin-top: 12px; }
+  .intro, .hero-links a, .contact-lead, .analyzer .proof-claim { font-size: 11pt; }
+  .hero-links a, .link-row a, .dashboards-links a, .site-footer a { min-height: 0; }
+  .analyzer, .feeds, .dashboards, .review, .things, .about, .experience, .contact { margin-top: 22px; }
+  .analyzer h2 { font-size: 22pt; }
+  .title, .education-title { font-size: 15pt; }
+  .analyzer h3, .what h3, .things h3 { font-size: 11pt; }
+  .diagram { display: grid; grid-template-columns: 220px minmax(0, 1fr); column-gap: 24px; align-items: end; margin-top: 12px; }
+  .diagram figcaption { grid-area: 1 / 2; margin: 0; }
+  .flow-wide { display: none; }
+  .flow-tall { display: block; grid-area: 1 / 1; }
+  .outcome, .reasoning, .closing { margin-top: 16px; }
+  .analyzer .proof-number { font-size: 40pt; }
+  .shortfall-cases { margin-top: 10px; }
+  .cases { max-width: 260px; }
+  .dashboards-lead, .review-rule, .feeds-record dt { font-size: 14pt; }
+  .feeds-record div { padding-block: 6px; }
+  .cansat-drawing, .things-pair, .gitlift { margin-top: 12px; }
+  .portrait { display: none; }
+  .ledger li { padding-block: 6px; }
+  .education-title { margin-top: 16px; margin-bottom: 8px; }
+  .contact-email { margin-top: 4px; font-size: 18pt; }
+  .site-footer { margin-top: 16px; padding: 0; }
+  h2, h3 { break-after: avoid; }
+  li, figure, img, .things-pair, .feeds { break-inside: avoid; }
 }
