@@ -6,22 +6,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found - Rahul Bandi</title>
   <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFFFFF">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
-  <script src="/assets/theme-init.js"></script>
 </head>
 <body>
-  <main class="wrap lost">
-    <p class="eyebrow">Error 404</p>
-    <h1>This page <em>failed to build.</em></h1>
-    <p class="lede">
-      Root cause: the link you followed points somewhere that doesn&rsquo;t exist. It&rsquo;s an
-      infrastructure problem, not a code change, so nobody needs to be blamed.
-    </p>
-    <p class="hero__actions">
-      <a class="btn btn--solid" href="/">Back to the home page</a>
-      <a class="btn" href="mailto:rahulbandi568@gmail.com">Tell me about the broken link</a>
-    </p>
+  <header class="site-header page">
+    <a class="wordmark" href="/">Rahul Bandi</a>
+  </header>
+  <main class="lost page">
+    <h1>This page failed to build.</h1>
+    <p class="intro">Root cause: the link you followed points somewhere that doesn’t exist. It’s an infrastructure problem, not a code change, so nobody needs to be blamed.</p>
+    <ol class="log">
+      <li><span class="log-row"><span class="log-n">1</span><span class="log-text">Fetching the page you asked for</span></span></li>
+      <li class="is-cause"><span class="log-row"><span class="log-n">2</span><span class="log-text">error: 404, page not found</span></span></li>
+      <li><span class="log-row"><span class="log-n">3</span><span class="log-text">Build FAILED</span></span></li>
+    </ol>
+    <ul class="link-row">
+      <li><a href="/">Back to the home page</a></li>
+      <li><a href="mailto:rahulbandi568@gmail.com">Tell me about the broken link</a></li>
+    </ul>
   </main>
 </body>
 </html>

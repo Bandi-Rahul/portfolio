@@ -5,35 +5,32 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rahul Bandi - LLM agents for CI, build &amp; release engineering</title>
-  <meta name="description" content="Rahul Bandi, Staff Software Technician at NI (Emerson). Builds LLM agents and automation that explain why CI builds fail. Bengaluru, India.">
+  <title>Rahul Bandi - LLM agents for CI, build and release</title>
+  <meta name="description" content="I find out why builds break. Staff Software Technician at NI (Emerson) in Bengaluru, leading the LLM-agent system that reads failed CI builds.">
   <meta name="author" content="Rahul Bandi">
   <link rel="canonical" href="https://rahulbandi.com/">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f4f0e8">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFFFFF">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rahul Bandi">
-  <meta property="og:title" content="Rahul Bandi - LLM agents for CI, build &amp; release engineering">
-  <meta property="og:description" content="Staff Software Technician at NI (Emerson). I build the tooling that explains why builds break.">
+  <meta property="og:title" content="Rahul Bandi - LLM agents for CI, build and release">
+  <meta property="og:description" content="I find out why builds break. Staff Software Technician at NI (Emerson) in Bengaluru, leading the LLM-agent system that reads failed CI builds.">
   <meta property="og:url" content="https://rahulbandi.com/">
   <meta property="og:image" content="https://rahulbandi.com/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Rahul Bandi - I build the tooling that explains why builds break.">
+  <meta property="og:image:alt" content="I find out why builds break. Below it, a build log with the line that caused the failure circled in red pencil.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Rahul Bandi - LLM agents for CI, build &amp; release engineering">
-  <meta name="twitter:description" content="Staff Software Technician at NI (Emerson). I build the tooling that explains why builds break.">
+  <meta name="twitter:title" content="Rahul Bandi - LLM agents for CI, build and release">
+  <meta name="twitter:description" content="I find out why builds break. Staff Software Technician at NI (Emerson) in Bengaluru, leading the LLM-agent system that reads failed CI builds.">
   <meta name="twitter:image" content="https://rahulbandi.com/assets/og.png">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preload" href="assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/jetbrains-mono-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-
-  <script src="assets/theme-init.js"></script>
 
   <script type="application/ld+json">
   {
@@ -44,7 +41,7 @@
     "url": "https://rahulbandi.com/",
     "image": "https://rahulbandi.com/assets/rahul.webp",
     "jobTitle": "Staff Software Technician",
-    "description": "Builds LLM agents and automation that explain why CI builds fail.",
+    "description": "Finds out why CI builds break, using LLM agents and automation.",
     "knowsAbout": ["Build and release engineering", "CI/CD", "LLM agents", "Azure DevOps", "Python"],
     "worksFor": { "@type": "Organization", "name": "National Instruments (Emerson)" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "BITS Pilani" },
@@ -59,370 +56,218 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap site-header__inner">
-      <a class="wordmark" href="#top" aria-label="Rahul Bandi, back to top">rahul bandi</a>
-      <nav id="site-nav" class="site-nav" aria-label="Primary">
-        <ul>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <div class="site-header__tools">
-        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
-          </svg>
-        </button>
-        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-          <span>Menu</span>
-        </button>
-      </div>
-    </div>
+  <header class="site-header page">
+    <a class="wordmark" href="/">Rahul Bandi</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="Rahul_Bandi_Resume.pdf">Resume</a></li>
+        <li><a href="mailto:rahulbandi568@gmail.com">Email</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main id="main">
-    <section class="hero wrap" id="top" aria-labelledby="hero-title">
-      <p class="eyebrow">Staff Software Technician &middot; Build, Test &amp; Release &middot; Bengaluru</p>
-      <h1 id="hero-title">I build the tooling that explains <em>why builds break.</em></h1>
-      <div class="hero__grid">
-        <div>
-          <p class="lede">
-            I work on the Build, Test &amp; Release team at NI (Emerson), where I lead an LLM-agent
-            system that reads failed builds so engineers don&rsquo;t have to. I&rsquo;m also studying
-            AI &amp; ML at BITS Pilani, and I&rsquo;m as interested in applied ML as I am in the
-            build and release work that got me here.
-          </p>
-          <p class="hero__actions">
-            <a class="btn btn--solid" href="#work">Read the case studies</a>
-            <a class="btn" href="Rahul_Bandi_Resume.pdf">Resume (PDF)</a>
-            <a class="btn" href="mailto:rahulbandi568@gmail.com">Email me</a>
-          </p>
-        </div>
-        <aside class="now" aria-label="What I'm doing now">
-          <h2 class="mono-label">Now</h2>
-          <ul>
-            <li>Leading the Build Failure Analyzer at NI</li>
-            <li>Part-time B.Tech in AI &amp; ML, BITS Pilani</li>
-            <li>Reading: maths for machine learning, graph theory, system design</li>
-          </ul>
-        </aside>
+    <section class="hero page" aria-labelledby="hero-title">
+      <h1 id="hero-title">I find out why builds break.</h1>
+      <div class="hero-intro grid">
+        <p class="intro">I’m a Staff Software Technician on the Build, Test&nbsp;&amp;&nbsp;Release team at NI (Emerson) in Bengaluru. I lead the LLM-agent system that reads our failed CI builds and names the change that probably caused them.</p>
+        <ul class="hero-links">
+          <li><a href="Rahul_Bandi_Resume.pdf">Resume (PDF)</a></li>
+          <li><a href="https://github.com/Bandi-Rahul" rel="me">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/rahul-bandi-479272272/" rel="me">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="triage page" aria-labelledby="triage-title">
+      <div class="triage-head">
+        <h2 id="triage-title">Which line broke this build?</h2>
+        <button type="button" class="log-switch" hidden>Try the second log</button>
       </div>
 
-      <dl class="metrics">
-        <div><dt>Failed builds triaged</dt><dd>1,350+</dd></div>
-        <div><dt>Resolved with no LLM call</dt><dd>~65%</dd></div>
-        <div><dt>Eval cases passing</dt><dd>217<span>/250</span></dd></div>
-        <div><dt>Saved per failure</dt><dd>10-15<span> min</span></dd></div>
-        <div><dt>Linux feeds published</dt><dd>200+</dd></div>
+      <ol class="log">
+        <li><span class="log-row"><span class="log-n">1</span><span class="log-time">10:14:02</span><span class="log-text">Restoring dependencies...</span></span></li>
+        <li><span class="log-row"><span class="log-n">2</span><span class="log-time">10:14:09</span><span class="log-text">Compiling module core</span></span></li>
+        <li class="is-cause"><span class="log-row"><span class="log-n">3</span><span class="log-time">10:14:11</span><span class="log-text">fatal: could not resolve host: artifacts.internal.example</span></span></li>
+        <li><span class="log-row"><span class="log-n">4</span><span class="log-time">10:14:11</span><span class="log-text">error: dependency restore failed</span></span></li>
+        <li><span class="log-row"><span class="log-n">5</span><span class="log-time">10:14:11</span><span class="log-text">Build FAILED</span></span></li>
+      </ol>
+
+      <div class="verdict grid">
+        <div class="verdict-answer">
+          <p class="verdict-text" aria-live="polite"><strong>Line 3.</strong> The restore on line 4 failed only because the build machine couldn’t find the host. That makes it an infrastructure problem, so nobody’s code is to blame.</p>
+        </div>
+        <p class="verdict-source">The verdict comes from <a href="https://github.com/Bandi-Rahul/build-failure-triage">build-failure-triage</a>, a small public version of the first step.</p>
+      </div>
+    </section>
+    <script src="script.js"></script>
+
+    <article class="analyzer page" id="work" aria-labelledby="analyzer-title">
+      <h2 id="analyzer-title">Build Failure&nbsp;Analyzer</h2>
+      <p class="intro">When a CI build fails, someone has to read the logs, decide whether the cause is infrastructure or a code change, and work out which pull request broke it. That happens dozens of times a week. This system does the first pass.</p>
+
+      <figure class="diagram">
+        <figcaption>Out of every 100 failed builds, about 65 are settled by fixed checks. Only the rest reach a language model, and nothing is filed until a person agrees.</figcaption>
+        <p class="visually-hidden">Diagram: fixed checks settle about 65 of the 100 and no model is called. The other 35 or so go to a root-cause agent that names the pull request, then to a second model that checks that call, then to a person who signs off before a bug is filed.</p>
+<svg class="flow flow-wide" viewBox="0 0 1180 330" aria-hidden="true"><path class="flow-settled" d="M0 20.0H330M0 22.9H330M0 25.8H330M0 28.7H330M0 31.6H330M0 34.5H330M0 37.4H330M0 40.3H330M0 43.2H330M0 46.1H330M0 49.0H330M0 51.9H330M0 54.8H330M0 57.7H330M0 60.6H330M0 63.5H330M0 66.4H330M0 69.3H330M0 72.2H330M0 75.1H330M0 78.0H330M0 80.9H330M0 83.8H330M0 86.7H330M0 89.6H330M0 92.5H330M0 95.4H330M0 98.3H330M0 101.2H330M0 104.1H330M0 107.0H330M0 109.9H330M0 112.8H330M0 115.7H330M0 118.6H330M0 121.5H330M0 124.4H330M0 127.3H330M0 130.2H330M0 133.1H330M0 136.0H330M0 138.9H330M0 141.8H330M0 144.7H330M0 147.6H330M0 150.5H330M0 153.4H330M0 156.3H330M0 159.2H330M0 162.1H330M0 165.0H330M0 167.9H330M0 170.8H330M0 173.7H330M0 176.6H330M0 179.5H330M0 182.4H330M0 185.3H330M0 188.2H330M0 191.1H330M0 194.0H330M0 196.9H330M0 199.8H330M0 202.7H330M0 205.6H330"/><path class="flow-onward" d="M0 208.5H330C430 208.5 430 138.0 530 138.0H1170M0 211.4H330C430 211.4 430 139.5 530 139.5H1170M0 214.3H330C430 214.3 430 141.0 530 141.0H1170M0 217.2H330C430 217.2 430 142.5 530 142.5H1170M0 220.1H330C430 220.1 430 144.0 530 144.0H1170M0 223.0H330C430 223.0 430 145.5 530 145.5H1170M0 225.9H330C430 225.9 430 147.0 530 147.0H1170M0 228.8H330C430 228.8 430 148.5 530 148.5H1170M0 231.7H330C430 231.7 430 150.0 530 150.0H1170M0 234.6H330C430 234.6 430 151.5 530 151.5H1170M0 237.5H330C430 237.5 430 153.0 530 153.0H1170M0 240.4H330C430 240.4 430 154.5 530 154.5H1170M0 243.3H330C430 243.3 430 156.0 530 156.0H1170M0 246.2H330C430 246.2 430 157.5 530 157.5H1170M0 249.1H330C430 249.1 430 159.0 530 159.0H1170M0 252.0H330C430 252.0 430 160.5 530 160.5H1170M0 254.9H330C430 254.9 430 162.0 530 162.0H1170M0 257.8H330C430 257.8 430 163.5 530 163.5H1170M0 260.7H330C430 260.7 430 165.0 530 165.0H1170M0 263.6H330C430 263.6 430 166.5 530 166.5H1170M0 266.5H330C430 266.5 430 168.0 530 168.0H1170M0 269.4H330C430 269.4 430 169.5 530 169.5H1170M0 272.3H330C430 272.3 430 171.0 530 171.0H1170M0 275.2H330C430 275.2 430 172.5 530 172.5H1170M0 278.1H330C430 278.1 430 174.0 530 174.0H1170M0 281.0H330C430 281.0 430 175.5 530 175.5H1170M0 283.9H330C430 283.9 430 177.0 530 177.0H1170M0 286.8H330C430 286.8 430 178.5 530 178.5H1170M0 289.7H330C430 289.7 430 180.0 530 180.0H1170M0 292.6H330C430 292.6 430 181.5 530 181.5H1170M0 295.5H330C430 295.5 430 183.0 530 183.0H1170M0 298.4H330C430 298.4 430 184.5 530 184.5H1170M0 301.3H330C430 301.3 430 186.0 530 186.0H1170M0 304.2H330C430 304.2 430 187.5 530 187.5H1170M0 307.1H330C430 307.1 430 189.0 530 189.0H1170"/><path class="flow-gate" d="M330 10V318M540 120V208M760 120V208"/><path class="flow-person" d="M1170 120V208"/><text x="346" y="40" class="flow-t">Fixed checks settle about 65</text><text x="346" y="60" class="flow-s">No model is called</text><text x="540" y="236" class="flow-t">Root-cause agent</text><text x="540" y="256" class="flow-s">Names the pull request</text><text x="760" y="236" class="flow-t">Second model</text><text x="760" y="256" class="flow-s">Checks that call</text><text x="1173" y="236" class="flow-t" text-anchor="end">A person</text><text x="1173" y="256" class="flow-s" text-anchor="end">Signs off before a bug is filed</text></svg>
+<svg class="flow flow-tall" viewBox="0 0 340 480" aria-hidden="true"><path class="flow-settled" d="M71 0V120M73 0V120M75 0V120M77 0V120M79 0V120M81 0V120M83 0V120M85 0V120M87 0V120M89 0V120M91 0V120M93 0V120M95 0V120M97 0V120M99 0V120M101 0V120M103 0V120M105 0V120M107 0V120M109 0V120M111 0V120M113 0V120M115 0V120M117 0V120M119 0V120M121 0V120M123 0V120M125 0V120M127 0V120M129 0V120M131 0V120M133 0V120M135 0V120M137 0V120M139 0V120M141 0V120M143 0V120M145 0V120M147 0V120M149 0V120M151 0V120M153 0V120M155 0V120M157 0V120M159 0V120M161 0V120M163 0V120M165 0V120M167 0V120M169 0V120M171 0V120M173 0V120M175 0V120M177 0V120M179 0V120M181 0V120M183 0V120M185 0V120M187 0V120M189 0V120M191 0V120M193 0V120M195 0V120M197 0V120M199 0V120"/><path class="flow-onward" d="M1 0V470M3 0V470M5 0V470M7 0V470M9 0V470M11 0V470M13 0V470M15 0V470M17 0V470M19 0V470M21 0V470M23 0V470M25 0V470M27 0V470M29 0V470M31 0V470M33 0V470M35 0V470M37 0V470M39 0V470M41 0V470M43 0V470M45 0V470M47 0V470M49 0V470M51 0V470M53 0V470M55 0V470M57 0V470M59 0V470M61 0V470M63 0V470M65 0V470M67 0V470M69 0V470"/><path class="flow-gate" d="M0 120H200M0 240H82M0 350H82"/><path class="flow-person" d="M0 470H82"/><text x="96" y="148" class="flow-t">Fixed checks settle about 65</text><text x="96" y="168" class="flow-s">No model is called</text><text x="96" y="246" class="flow-t">Root-cause agent</text><text x="96" y="266" class="flow-s">Names the pull request</text><text x="96" y="356" class="flow-t">Second model</text><text x="96" y="376" class="flow-s">Checks that call</text><text x="96" y="456" class="flow-t">A person</text><text x="96" y="476" class="flow-s">Signs off before a bug is filed</text></svg>
+      </figure>
+
+      <section class="outcome grid">
+        <h3 class="visually-hidden">What happened</h3>
+        <p class="proof-number">525 of 573</p>
+        <div class="proof-text">
+          <p class="proof-claim">bug calls were confirmed by the people who triage them. That’s 92%.</p>
+          <p>It has analyzed 1,350+ failed builds across 600+ work items and saves about 10 to 15 minutes of manual triage per failure. It also won an <a href="assets/certificates/rd-excellence-2026.jpg">R&amp;D Excellence Award<span class="visually-hidden"> certificate</span></a> in Emerson’s 2026 R&amp;D Global Awards.</p>
+        </div>
+      </section>
+
+      <div class="reasoning grid">
+        <section class="approach">
+          <h3>Why it works this way</h3>
+          <p>Models are slow, cost money, and are sometimes confidently wrong. So the cheap checks go first: known infrastructure patterns, duplicates and dependency tracing. Claude Sonnet looks for the root cause in what’s left, GPT checks its answer, and Claude Haiku groups similar failures.</p>
+        </section>
+        <section class="shortfall">
+          <h3>Where it falls short</h3>
+          <p>It still gets 33 of my 250 labelled test cases wrong. I run that set against every change to the prompts and rules, and it’s why a person signs off before any bug is filed.</p>
+          <figure class="shortfall-cases">
+            <svg class="cases" viewBox="0 0 444 174" role="img" aria-label="250 test cases drawn as squares: 217 solid squares are right and 33 outlined squares are wrong."><path class="case-pass" d="M0 0h12v12h-12zM18 0h12v12h-12zM36 0h12v12h-12zM54 0h12v12h-12zM72 0h12v12h-12zM90 0h12v12h-12zM108 0h12v12h-12zM126 0h12v12h-12zM144 0h12v12h-12zM162 0h12v12h-12zM180 0h12v12h-12zM198 0h12v12h-12zM216 0h12v12h-12zM234 0h12v12h-12zM252 0h12v12h-12zM270 0h12v12h-12zM288 0h12v12h-12zM306 0h12v12h-12zM324 0h12v12h-12zM342 0h12v12h-12zM360 0h12v12h-12zM378 0h12v12h-12zM396 0h12v12h-12zM414 0h12v12h-12zM432 0h12v12h-12zM0 18h12v12h-12zM18 18h12v12h-12zM36 18h12v12h-12zM54 18h12v12h-12zM72 18h12v12h-12zM90 18h12v12h-12zM108 18h12v12h-12zM126 18h12v12h-12zM144 18h12v12h-12zM162 18h12v12h-12zM180 18h12v12h-12zM198 18h12v12h-12zM216 18h12v12h-12zM234 18h12v12h-12zM252 18h12v12h-12zM270 18h12v12h-12zM288 18h12v12h-12zM306 18h12v12h-12zM324 18h12v12h-12zM342 18h12v12h-12zM360 18h12v12h-12zM378 18h12v12h-12zM396 18h12v12h-12zM414 18h12v12h-12zM432 18h12v12h-12zM0 36h12v12h-12zM18 36h12v12h-12zM36 36h12v12h-12zM54 36h12v12h-12zM72 36h12v12h-12zM90 36h12v12h-12zM108 36h12v12h-12zM126 36h12v12h-12zM144 36h12v12h-12zM162 36h12v12h-12zM180 36h12v12h-12zM198 36h12v12h-12zM216 36h12v12h-12zM234 36h12v12h-12zM252 36h12v12h-12zM270 36h12v12h-12zM288 36h12v12h-12zM306 36h12v12h-12zM324 36h12v12h-12zM342 36h12v12h-12zM360 36h12v12h-12zM378 36h12v12h-12zM396 36h12v12h-12zM414 36h12v12h-12zM432 36h12v12h-12zM0 54h12v12h-12zM18 54h12v12h-12zM36 54h12v12h-12zM54 54h12v12h-12zM72 54h12v12h-12zM90 54h12v12h-12zM108 54h12v12h-12zM126 54h12v12h-12zM144 54h12v12h-12zM162 54h12v12h-12zM180 54h12v12h-12zM198 54h12v12h-12zM216 54h12v12h-12zM234 54h12v12h-12zM252 54h12v12h-12zM270 54h12v12h-12zM288 54h12v12h-12zM306 54h12v12h-12zM324 54h12v12h-12zM342 54h12v12h-12zM360 54h12v12h-12zM378 54h12v12h-12zM396 54h12v12h-12zM414 54h12v12h-12zM432 54h12v12h-12zM0 72h12v12h-12zM18 72h12v12h-12zM36 72h12v12h-12zM54 72h12v12h-12zM72 72h12v12h-12zM90 72h12v12h-12zM108 72h12v12h-12zM126 72h12v12h-12zM144 72h12v12h-12zM162 72h12v12h-12zM180 72h12v12h-12zM198 72h12v12h-12zM216 72h12v12h-12zM234 72h12v12h-12zM252 72h12v12h-12zM270 72h12v12h-12zM288 72h12v12h-12zM306 72h12v12h-12zM324 72h12v12h-12zM342 72h12v12h-12zM360 72h12v12h-12zM378 72h12v12h-12zM396 72h12v12h-12zM414 72h12v12h-12zM432 72h12v12h-12zM0 90h12v12h-12zM18 90h12v12h-12zM36 90h12v12h-12zM54 90h12v12h-12zM72 90h12v12h-12zM90 90h12v12h-12zM108 90h12v12h-12zM126 90h12v12h-12zM144 90h12v12h-12zM162 90h12v12h-12zM180 90h12v12h-12zM198 90h12v12h-12zM216 90h12v12h-12zM234 90h12v12h-12zM252 90h12v12h-12zM270 90h12v12h-12zM288 90h12v12h-12zM306 90h12v12h-12zM324 90h12v12h-12zM342 90h12v12h-12zM360 90h12v12h-12zM378 90h12v12h-12zM396 90h12v12h-12zM414 90h12v12h-12zM432 90h12v12h-12zM0 108h12v12h-12zM18 108h12v12h-12zM36 108h12v12h-12zM54 108h12v12h-12zM72 108h12v12h-12zM90 108h12v12h-12zM108 108h12v12h-12zM126 108h12v12h-12zM144 108h12v12h-12zM162 108h12v12h-12zM180 108h12v12h-12zM198 108h12v12h-12zM216 108h12v12h-12zM234 108h12v12h-12zM252 108h12v12h-12zM270 108h12v12h-12zM288 108h12v12h-12zM306 108h12v12h-12zM324 108h12v12h-12zM342 108h12v12h-12zM360 108h12v12h-12zM378 108h12v12h-12zM396 108h12v12h-12zM414 108h12v12h-12zM432 108h12v12h-12zM0 126h12v12h-12zM18 126h12v12h-12zM36 126h12v12h-12zM54 126h12v12h-12zM72 126h12v12h-12zM90 126h12v12h-12zM108 126h12v12h-12zM126 126h12v12h-12zM144 126h12v12h-12zM162 126h12v12h-12zM180 126h12v12h-12zM198 126h12v12h-12zM216 126h12v12h-12zM234 126h12v12h-12zM252 126h12v12h-12zM270 126h12v12h-12zM288 126h12v12h-12zM306 126h12v12h-12zM324 126h12v12h-12zM342 126h12v12h-12zM360 126h12v12h-12zM378 126h12v12h-12zM396 126h12v12h-12zM414 126h12v12h-12zM432 126h12v12h-12zM0 144h12v12h-12zM18 144h12v12h-12zM36 144h12v12h-12zM54 144h12v12h-12zM72 144h12v12h-12zM90 144h12v12h-12zM108 144h12v12h-12zM126 144h12v12h-12zM144 144h12v12h-12zM162 144h12v12h-12zM180 144h12v12h-12zM198 144h12v12h-12zM216 144h12v12h-12zM234 144h12v12h-12zM252 144h12v12h-12zM270 144h12v12h-12zM288 144h12v12h-12z"/><path class="case-miss" d="M306.75 144.75h10.5v10.5h-10.5zM324.75 144.75h10.5v10.5h-10.5zM342.75 144.75h10.5v10.5h-10.5zM360.75 144.75h10.5v10.5h-10.5zM378.75 144.75h10.5v10.5h-10.5zM396.75 144.75h10.5v10.5h-10.5zM414.75 144.75h10.5v10.5h-10.5zM432.75 144.75h10.5v10.5h-10.5zM0.75 162.75h10.5v10.5h-10.5zM18.75 162.75h10.5v10.5h-10.5zM36.75 162.75h10.5v10.5h-10.5zM54.75 162.75h10.5v10.5h-10.5zM72.75 162.75h10.5v10.5h-10.5zM90.75 162.75h10.5v10.5h-10.5zM108.75 162.75h10.5v10.5h-10.5zM126.75 162.75h10.5v10.5h-10.5zM144.75 162.75h10.5v10.5h-10.5zM162.75 162.75h10.5v10.5h-10.5zM180.75 162.75h10.5v10.5h-10.5zM198.75 162.75h10.5v10.5h-10.5zM216.75 162.75h10.5v10.5h-10.5zM234.75 162.75h10.5v10.5h-10.5zM252.75 162.75h10.5v10.5h-10.5zM270.75 162.75h10.5v10.5h-10.5zM288.75 162.75h10.5v10.5h-10.5zM306.75 162.75h10.5v10.5h-10.5zM324.75 162.75h10.5v10.5h-10.5zM342.75 162.75h10.5v10.5h-10.5zM360.75 162.75h10.5v10.5h-10.5zM378.75 162.75h10.5v10.5h-10.5zM396.75 162.75h10.5v10.5h-10.5zM414.75 162.75h10.5v10.5h-10.5zM432.75 162.75h10.5v10.5h-10.5z"/></svg>
+            <figcaption><span class="key key-pass" aria-hidden="true"></span>217 right <span class="key key-miss" aria-hidden="true"></span>33 wrong</figcaption>
+          </figure>
+        </section>
+      </div>
+
+      <div class="closing">
+        <p>The code is internal to NI. A small public version, <a href="https://github.com/Bandi-Rahul/build-failure-triage">build-failure-triage on GitHub</a>, shows the first step.</p>
+        <p>Built with Python, the Azure DevOps REST API, the GitHub Copilot SDK, SQLite, pytest and Poetry.</p>
+      </div>
+    </article>
+
+    <section class="feeds page grid" aria-labelledby="feeds-title">
+      <div class="feeds-intro">
+        <h2 class="title" id="feeds-title">Linux feed publishing</h2>
+        <p>Publishing a Linux package feed used to be a long manual checklist. I turned it into one Azure DevOps pipeline that handles the whole run, including the CDN cache purge and SHA256 checks.</p>
+      </div>
+      <dl class="feeds-record">
+        <div><dt>200+</dt><dd>feeds published through it</dd></div>
+        <div><dt>3 to 4 hours</dt><dd>of manual work saved on each release</dd></div>
+        <div><dt>All</dt><dd>of NI’s Linux feeds are published this way. The Penang site uses it too.</dd></div>
       </dl>
     </section>
 
-    <section class="section" id="work" aria-labelledby="work-title">
-      <div class="wrap section__grid">
-        <h2 class="section__label" id="work-title"><span>01</span> Selected work</h2>
-        <div class="section__body">
+    <section class="dashboards page grid" aria-labelledby="dashboards-title">
+      <h2 class="title" id="dashboards-title">CI dashboard tools</h2>
+      <p class="dashboards-lead">About 350 <span class="nowrap">engineer-hours</span> saved per release cycle.</p>
+      <p class="dashboards-text">I wrote Python and Selenium tools that replaced a daily round of manual dashboard checks and flagged CI test events that had stalled. The code is internal to NI, but there are small public versions of both.</p>
+            <ul class="link-row dashboards-links">
+        <li><a href="https://github.com/Bandi-Rahul/ci-dashboard-report">ci-dashboard-report on GitHub</a></li>
+        <li><a href="https://github.com/Bandi-Rahul/stale-event-detector">stale-event-detector on GitHub</a></li>
+      </ul>
+    </section>
 
-          <article class="case" aria-labelledby="case-bfa">
-            <header class="case__head">
-              <h3 id="case-bfa">Build Failure Analyzer</h3>
-              <dl class="snapshot">
-                <div><dt>Role</dt><dd>Built it, now lead</dd></div>
-                <div><dt>Since</dt><dd>2024</dd></div>
-                <div><dt>Status</dt><dd>In production</dd></div>
-                <div><dt>Used by</dt><dd>Teams across NI</dd></div>
-              </dl>
-            </header>
-
-            <p class="case__lede">
-              When a CI build fails, someone has to read the logs, decide whether the cause is the
-              infrastructure or a code change, and work out which pull request broke it. That happens
-              dozens of times a week. I built a system that does the first pass.
-            </p>
-
-            <h4 class="mono-label">How it works</h4>
-            <figure class="split">
-              <div class="split__bar" role="img" aria-label="Of every 100 failed builds, about 65 are resolved by deterministic checks and about 35 go on to the agents.">
-                <span class="split__a"></span><span class="split__b"></span>
-              </div>
-              <figcaption>
-                <span><i class="swatch swatch--a" aria-hidden="true"></i>about 65 in 100 settled by fixed checks, no model call</span>
-                <span><i class="swatch swatch--b" aria-hidden="true"></i>about 35 go on to the agents</span>
-              </figcaption>
-            </figure>
-            <ol class="flow">
-              <li>A failed build lands in the review queue.</li>
-              <li>
-                <strong>Deterministic checks run first:</strong> known infrastructure patterns,
-                duplicate detection, failure clustering and dependency tracing.
-                <span class="tag">about 65% of failures end here</span>
-              </li>
-              <li>What&rsquo;s left goes to a root-cause agent. It reads the logs and PR history through tools and names the pull request that most likely caused the break.</li>
-              <li>A second agent, running on a different model, checks that call before anything is posted.</li>
-              <li>The result is commented on the work item. A triager confirms it, and only then does the system file or link a bug.</li>
-            </ol>
-            <p class="case__note">
-              Models are slow, cost money and are sometimes confidently wrong. So the cheap checks go
-              first, a second model reviews the first, and a person signs off before anything is filed.
-              Different jobs use different models: Claude Sonnet for root cause, GPT as the validator,
-              Claude Haiku for clustering.
-            </p>
-
-            <h4 class="mono-label">Results</h4>
-            <ul class="results">
-              <li>1,350+ failed builds analyzed across 600+ work items.</li>
-              <li>Saves roughly 10-15 minutes of manual triage per failure.</li>
-              <li>Scores 217 of 250 on a labeled eval set, which I use to check every change to the prompts and rules.</li>
-              <li>Won an R&amp;D Excellence Award in Emerson&rsquo;s 2026 R&amp;D Global Awards.</li>
-            </ul>
-            <h4 class="mono-label">Where it falls short</h4>
-            <p>
-              It still gets 33 of my 250 eval cases wrong, and a model can be wrong with total
-              confidence. That&rsquo;s why a triager&rsquo;s sign-off is a hard gate before any bug is
-              filed, not an optional step.
-            </p>
-            <p class="case__links">
-              The code is internal to NI. A small public version shows the first step: finding the real
-              error in a build log and labelling it infrastructure or code.
-              <a href="https://github.com/Bandi-Rahul/build-failure-triage" target="_blank" rel="noopener noreferrer">build-failure-triage on GitHub<span class="sr-only"> (opens in new tab)</span></a>
-            </p>
-            <p class="stack"><span class="mono-label">Stack</span> Python &middot; Azure DevOps REST API &middot; GitHub Copilot SDK &middot; SQLite &middot; pytest &middot; Poetry</p>
-          </article>
-
-          <article class="case" aria-labelledby="case-review">
-            <header class="case__head">
-              <h3 id="case-review">Infrastructure Failure Review Agent</h3>
-              <dl class="snapshot">
-                <div><dt>Role</dt><dd>Built it</dd></div>
-                <div><dt>Since</dt><dd>2026</dd></div>
-                <div><dt>Status</dt><dd>In review</dd></div>
-                <div><dt>Ships as</dt><dd>Python package + agent skill</dd></div>
-              </dl>
-            </header>
-            <p class="case__lede">
-              An AI reviewer reads the build-failure report and writes up the infrastructure problems.
-              The trouble with leaving that to a model is that two runs on the same report can disagree.
-              I made it predictable.
-            </p>
-            <ul class="results">
-              <li>The reviewer must report every infrastructure cause that hits five or more distinct builds. That rule lives in code, not in the prompt.</li>
-              <li>It can still add rarer failures it thinks are worth a look, so judgment stays where it helps.</li>
-              <li>Each finding traces back to the builds behind it, so a reviewer can audit it.</li>
-              <li>Ships as a tested Python package with an agent skill and its own Azure DevOps pipeline.</li>
-            </ul>
-            <p class="stack"><span class="mono-label">Stack</span> Python &middot; LLM agent skill &middot; Azure DevOps Pipelines &middot; pytest</p>
-          </article>
-
-          <article class="case" aria-labelledby="case-feeds">
-            <header class="case__head">
-              <h3 id="case-feeds">Linux feed publishing pipeline</h3>
-              <dl class="snapshot">
-                <div><dt>Role</dt><dd>Owner</dd></div>
-                <div><dt>Since</dt><dd>2024</dd></div>
-                <div><dt>Status</dt><dd>In production</dd></div>
-                <div><dt>Used by</dt><dd>Teams across NI</dd></div>
-              </dl>
-            </header>
-            <p class="case__lede">
-              Publishing a Linux package feed used to be a long manual checklist. I turned it into an
-              Azure DevOps pipeline that handles the whole run, including the CDN cache purge and
-              SHA256 checksum checks. It is now how NI publishes all of its Linux feeds.
-            </p>
-            <ul class="results">
-              <li>Used across the company to publish every Linux feed.</li>
-              <li>Published 200+ feeds through it.</li>
-              <li>Saves 3-4 manual hours on every patch or feed release.</li>
-              <li>The <code>sync_feeds</code> pipeline is also used by NI&rsquo;s Penang site.</li>
-            </ul>
-            <p class="stack"><span class="mono-label">Stack</span> Azure DevOps Pipelines &middot; Python &middot; YAML &middot; DEB/RPM/IPK packaging</p>
-          </article>
-
-          <h3 class="index-title">Smaller things</h3>
-          <ul class="index">
-            <li>
-              <a href="https://github.com/Bandi-Rahul/ci-dashboard-report" target="_blank" rel="noopener noreferrer">
-                <span class="index__name">CI Dashboard Report</span>
-                <span class="index__desc">Scrapes CI dashboards and rolls every product and version into one sortable HTML report. It replaced a dozen-tab morning routine.</span>
-                <span class="index__tech">Python &middot; Selenium</span>
-                <span class="sr-only">(opens in new tab)</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/Bandi-Rahul/stale-event-detector" target="_blank" rel="noopener noreferrer">
-                <span class="index__name">Stale Event Detector</span>
-                <span class="index__desc">Flags CI test events whose last run has fallen too far behind the newest build, so pipelines don&rsquo;t sit idle unnoticed.</span>
-                <span class="index__tech">Python</span>
-                <span class="sr-only">(opens in new tab)</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/Bandi-Rahul/build-failure-triage" target="_blank" rel="noopener noreferrer">
-                <span class="index__name">Build Failure Triage</span>
-                <span class="index__desc">A small standalone take on the analyzer: finds the real error in a build log and labels it infrastructure or code.</span>
-                <span class="index__tech">Python</span>
-                <span class="sr-only">(opens in new tab)</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/Bandi-Rahul/gesture-recognition" target="_blank" rel="noopener noreferrer">
-                <span class="index__name">Hand gesture recognition</span>
-                <span class="index__desc">Captured my own dataset, pulled 21 hand landmarks per frame with MediaPipe, and trained a Random Forest to read gestures live from a webcam. My first hands-on ML project.</span>
-                <span class="index__tech">Python &middot; OpenCV &middot; scikit-learn</span>
-                <span class="sr-only">(opens in new tab)</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/Bandi-Rahul/cansat" target="_blank" rel="noopener noreferrer">
-                <span class="index__name">CanSat</span>
-                <span class="index__desc">A can-sized satellite on an ESP32 that streams GPS and gas-sensor data over LoRa. Built for the IEEE Brixia European and DSU CanSat competitions.</span>
-                <span class="index__tech">C++ &middot; ESP32 &middot; LoRa</span>
-                <span class="sr-only">(opens in new tab)</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/Bandi-Rahul/gitlift" target="_blank" rel="noopener noreferrer">
-                <span class="index__name">GitLift</span>
-                <span class="index__desc">A Chrome extension that pushes my accepted solutions on LeetCode, GeeksforGeeks and HackerRank to GitHub automatically.</span>
-                <span class="index__tech">JavaScript</span>
-                <span class="sr-only">(opens in new tab)</span>
-              </a>
-            </li>
-          </ul>
-        </div>
+    <section class="review page" aria-labelledby="review-title">
+      <h2 class="title" id="review-title">Infrastructure Failure Review Agent</h2>
+      <p class="review-status">2026, in review</p>
+      <p class="review-rule">Any cause that hits five or more builds must be reported.</p>
+      <div class="review-text grid">
+        <p class="review-before">An AI reviewer reads the build-failure report and writes up the infrastructure problems. Two runs on the same report can disagree, so I moved that rule out of the prompt and into code.</p>
+        <p class="review-after">The model can still add rarer failures, and every finding links back to its builds.</p>
       </div>
     </section>
 
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="wrap section__grid">
-        <h2 class="section__label" id="about-title"><span>02</span> About</h2>
-        <div class="section__body about">
-          <img class="about__photo" src="assets/rahul.webp" width="480" height="600" alt="Rahul Bandi laughing, wearing glasses and a black shirt, seated outdoors" loading="lazy" decoding="async">
-          <div class="about__text">
-            <p>
-              I started with a diploma in computer engineering and information technology at NTTF.
-              Along the way I competed in the IEEE Brixia European CanSat and DSU CanSat competitions
-              with a small satellite that sent sensor and GPS data over radio.
-            </p>
-            <p>
-              In July 2024 I joined NI&rsquo;s Build, Test &amp; Release team, where the job is keeping
-              the CI that ships hardware drivers healthy. I like the debugging: reading a failure,
-              working out what actually broke, and then making sure nobody has to do that by hand a
-              second time. I became a Staff Software Technician in October 2026.
-            </p>
-            <p>
-              Now I&rsquo;m studying AI &amp; ML at BITS Pilani while working full-time, and the
-              Build Failure Analyzer is where the two meet.
-            </p>
-            <h3 class="mono-label principles-title">How I like to build</h3>
-            <ol class="principles">
-              <li><strong>Run the cheap checks first.</strong> About 65% of failures are settled before any model is called.</li>
-              <li><strong>Measure before changing anything.</strong> A 250-case eval set tells me whether a prompt change helped.</li>
-              <li><strong>Keep a person in the loop.</strong> A triager confirms every call before a bug is filed.</li>
-            </ol>
-            <dl class="facts">
-              <div><dt>Based in</dt><dd>Bengaluru, India</dd></div>
-              <div><dt>Studying</dt><dd>B.Tech, AI &amp; ML, BITS Pilani (work-integrated, since Jul 2025)</dd></div>
-              <div><dt>Diploma</dt><dd>Computer Engineering and Information Technology, NTTF, 2021 - 2024 (grade 9.07/10)</dd></div>
-              <div><dt>Learning</dt><dd>Mathematics for ML, discrete maths and graph theory, advanced Python, system design</dd></div>
-            </dl>
+    <section class="things page" aria-labelledby="things-title">
+      <h2 class="title" id="things-title">Things I made</h2>
+      <picture>
+        <source media="(max-width: 600px)" srcset="assets/cansat-narrow.webp" width="702" height="361">
+        <img class="cansat-drawing" src="assets/cansat.webp" width="1222" height="253" loading="lazy" decoding="async" alt="Exploded drawing of the CanSat: the frame, battery, perforated can, circuit boards, end cap and screws laid out in a row">
+      </picture>
+      <div class="things-pair grid">
+        <section class="cansat">
+          <h3>CanSat</h3>
+          <p>A satellite the size of a drinks can. It sent GPS and gas readings over LoRa radio on the way down. Built for the IEEE Brixia European and DSU CanSat competitions.</p>
+          <ul class="link-row">
+            <li><a href="https://github.com/Bandi-Rahul/cansat">CanSat on GitHub</a></li>
+            <li><a href="assets/certificates/ieee-brixia-cansat.pdf">IEEE Brixia certificate</a></li>
+            <li><a href="assets/certificates/dsu-cansat.pdf">DSU certificate</a></li>
+          </ul>
+        </section>
+        <section class="gesture">
+          <h3>Hand gesture recognition</h3>
+          <p>I captured my own dataset, pulled 21 hand landmarks per frame with MediaPipe, and trained a Random Forest to read gestures live from a webcam. My first hands-on ML project.</p>
+          <ul class="link-row">
+            <li><a href="https://github.com/Bandi-Rahul/gesture-recognition">gesture-recognition on GitHub</a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="gitlift"><strong>GitLift</strong> is a Chrome extension that pushes my accepted LeetCode, GeeksforGeeks and HackerRank solutions to GitHub. <a href="https://github.com/Bandi-Rahul/gitlift">GitLift on GitHub</a></p>
+    </section>
+
+    <section class="about page grid" id="about" aria-labelledby="about-title">
+      <div class="about-text">
+        <h2 class="title" id="about-title">About</h2>
+        <p>In July 2024 I joined NI’s Build, Test&nbsp;&amp;&nbsp;Release team, where the job is keeping the CI that ships hardware drivers healthy.</p>
+        <p>I like the debugging: reading a failure, working out what actually broke, and then making sure nobody has to do that by hand a second time.</p>
+        <p>Now I’m studying AI &amp; ML at BITS Pilani while working full-time, and the Build Failure Analyzer is where the two meet.</p>
+      </div>
+      <img class="portrait" src="assets/rahul.webp" width="480" height="600" loading="lazy" decoding="async" alt="Rahul Bandi laughing, wearing glasses and a black shirt, sitting on a lawn">
+    </section>
+
+    <section class="experience page" id="experience" aria-labelledby="experience-title">
+      <h2 class="title" id="experience-title">Experience</h2>
+      <p class="employer">National Instruments (Emerson), Bengaluru</p>
+      <ol class="ledger">
+        <li class="grid">
+          <p class="when">October 2026 to now</p>
+          <div class="what">
+            <h3>Staff Software Technician</h3>
+            <p>I lead the Build Failure Analyzer, own build and release for 65+ drivers within a 27-person team, and mentor newer teammates on CI failures.</p>
           </div>
-        </div>
-      </div>
+        </li>
+        <li class="grid">
+          <p class="when">July 2024 to September 2026</p>
+          <div class="what">
+            <h3>Software Technician</h3>
+            <p>I built the first version of the Build Failure Analyzer, the Linux feed pipeline and the CI dashboard tools. I also tracked down CI failures, including a flaky FlashCache unit test, an SBOM artifact name collision and a build-tool EOF bug.</p>
+          </div>
+        </li>
+      </ol>
+      <h2 class="title education-title">Education</h2>
+      <ol class="ledger">
+        <li class="grid">
+          <p class="when">July 2025 to now</p>
+          <div class="what">
+            <h3>B.Tech in AI &amp; ML, BITS Pilani</h3>
+            <p>Part-time, alongside work.</p>
+          </div>
+        </li>
+        <li class="grid">
+          <p class="when">2021 to 2024</p>
+          <div class="what">
+            <h3>Diploma in Computer Engineering and Information Technology, NTTF</h3>
+            <p>Grade 9.07/10.</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <section class="section" id="experience" aria-labelledby="exp-title">
-      <div class="wrap section__grid">
-        <h2 class="section__label" id="exp-title"><span>03</span> Experience</h2>
-        <div class="section__body">
-          <p class="employer">National Instruments (Emerson) <span>Bengaluru, India</span></p>
-
-          <article class="role">
-            <p class="role__dates">Oct 2026 - now</p>
-            <div>
-              <h3>Staff Software Technician, Build, Test &amp; Release</h3>
-              <ul>
-                <li>Lead the Build Failure Analyzer, the multi-agent system NI uses to triage failed builds.</li>
-                <li>Own build and release for 65+ drivers within a 27-person team.</li>
-                <li>Own the Linux feed publishing pipeline NI uses company-wide, saving 3-4 manual hours per release.</li>
-                <li>Mentor newer teammates on investigating CI failures.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="role">
-            <p class="role__dates">Jul 2024 - Sep 2026</p>
-            <div>
-              <h3>Software Technician, Build, Test &amp; Release</h3>
-              <ul>
-                <li>Built the first version of the Build Failure Analyzer.</li>
-                <li>Wrote Python and Selenium tools that replaced manual dashboard checks and flagged stalled CI events, saving about 350 engineer-hours per release cycle.</li>
-                <li>Published 200+ Linux package feeds through Azure DevOps.</li>
-                <li>Tracked down CI failures from a flaky FlashCache unit test to an SBOM artifact name collision and a build-tool EOF bug.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="recognition" aria-labelledby="rec-title">
-      <div class="wrap section__grid">
-        <h2 class="section__label" id="rec-title"><span>04</span> Recognition</h2>
-        <div class="section__body">
-          <ul class="ledger">
-            <li>
-              <span class="ledger__date">Sep 2026</span>
-              <span class="ledger__name">R&amp;D Excellence Award<span>Emerson R&amp;D Global Awards</span></span>
-              <a class="ledger__link" href="assets/certificates/rd-excellence-2026.jpg" target="_blank" rel="noopener noreferrer">Certificate <span class="sr-only">for the R&amp;D Excellence Award (opens in new tab)</span></a>
-            </li>
-            <li>
-              <span class="ledger__date">Aug 2023</span>
-              <span class="ledger__name">Professional Certificate Program in Blockchain<span>IIT Kanpur</span></span>
-              <a class="ledger__link" href="assets/certificates/iit-kanpur-blockchain.pdf" target="_blank" rel="noopener noreferrer">Certificate <span class="sr-only">for IIT Kanpur blockchain program (opens in new tab)</span></a>
-            </li>
-            <li>
-              <span class="ledger__date">CanSat</span>
-              <span class="ledger__name">IEEE Brixia European CanSat Competition<span>Participant</span></span>
-              <a class="ledger__link" href="assets/certificates/ieee-brixia-cansat.pdf" target="_blank" rel="noopener noreferrer">Certificate <span class="sr-only">for IEEE Brixia CanSat (opens in new tab)</span></a>
-            </li>
-            <li>
-              <span class="ledger__date">CanSat</span>
-              <span class="ledger__name">DSU CanSat Competition<span>Participant</span></span>
-              <a class="ledger__link" href="assets/certificates/dsu-cansat.pdf" target="_blank" rel="noopener noreferrer">Certificate <span class="sr-only">for DSU CanSat (opens in new tab)</span></a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap section__grid">
-        <h2 class="section__label" id="contact-title"><span>05</span> Contact</h2>
-        <div class="section__body">
-          <p class="contact__lead">
-            If you&rsquo;re hiring for ML engineering, build and release or DevOps, or you just want to
-            talk about CI, write to me.
-          </p>
-          <p><a class="contact__mail" href="mailto:rahulbandi568@gmail.com">rahulbandi568@gmail.com</a></p>
-          <ul class="contact__links">
-            <li><a href="https://www.linkedin.com/in/rahul-bandi-479272272/" target="_blank" rel="me noopener noreferrer">LinkedIn<span class="sr-only"> (opens in new tab)</span></a></li>
-            <li><a href="https://github.com/Bandi-Rahul" target="_blank" rel="me noopener noreferrer">GitHub<span class="sr-only"> (opens in new tab)</span></a></li>
-            <li><a href="Rahul_Bandi_Resume.pdf">Resume (PDF)</a></li>
-          </ul>
-        </div>
-      </div>
+    <section class="contact page" id="contact" aria-labelledby="contact-title">
+      <h2 class="visually-hidden" id="contact-title">Contact</h2>
+      <p class="contact-lead">If you’re hiring for ML engineering, build and release or DevOps, or you just want to talk about CI, write to me.</p>
+      <p><a class="contact-email" href="mailto:rahulbandi568@gmail.com">rahulbandi568@gmail.com</a></p>
+      <ul class="link-row">
+        <li><a href="https://www.linkedin.com/in/rahul-bandi-479272272/" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/Bandi-Rahul" rel="me">GitHub</a></li>
+        <li><a href="Rahul_Bandi_Resume.pdf">Resume (PDF)</a></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap site-footer__inner">
-      <p>&copy; 2026 Rahul Bandi &middot; Updated October 2026</p>
-      <p><a href="https://www.instagram.com/rahul._.bandi_/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in new tab)</span></a></p>
-    </div>
+  <footer class="site-footer page">
+    <p>© 2026 Rahul Bandi</p>
+    <p>Updated December 2026</p>
+    <p><a href="https://www.instagram.com/rahul._.bandi_/">Instagram</a></p>
   </footer>
-
-  <script src="script.js" defer></script>
 </body>
 </html>

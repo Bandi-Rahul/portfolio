@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="4" fill="#a8431c"/>
-  <text x="16" y="22.5" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#f4f0e8" text-anchor="middle">rb</text>
+  <path fill="#FFFFFF" d="M0 0h32v32H0z"/>
+  <path fill="#DCEDDF" d="M0 0h32v7H0zM0 12h32v8H0zM0 25h32v7H0z"/>
+  <path fill="#1A1A1A" d="M8 14h16v4H8z"/>
+  <ellipse cx="16" cy="16" rx="13.5" ry="8.5" fill="none" stroke="#C4162A" stroke-width="3"/>
 </svg>
