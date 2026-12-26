@@ -211,8 +211,8 @@ button.log-row:focus-visible { outline-offset: -3px; }
 .flow { display: block; width: 100%; height: auto; }
 .flow-tall { display: none; }
 .flow path { fill: none; }
-.flow-settled { stroke: var(--green); stroke-width: 1.1; }
-.flow-onward { stroke: var(--ink); stroke-width: 1.1; }
+.flow-settled { stroke: var(--green); stroke-width: 1; }
+.flow-onward { stroke: var(--ink); stroke-width: 0.65; }
 .flow .flow-gate { stroke: var(--ink); stroke-width: 3; }
 .flow .flow-person { stroke: var(--red); stroke-width: 6; }
 .flow-t { font: 650 17px "Archivo", Arial, sans-serif; fill: var(--ink); }
@@ -318,7 +318,7 @@ h3 { margin-bottom: 8px; }
 @media (max-width: 1259px) {
   .flow-wide .flow-t { font-size: 19.5px; }
   .flow-wide .flow-s { font-size: 17.5px; }
-  .flow-wide .flow-onward { stroke-width: 0.75; }
+  .flow-wide .flow-onward { stroke-width: 0.55; }
   .outcome { align-items: center; }
 }
 @media (max-width: 1100px) {
@@ -330,7 +330,7 @@ h3 { margin-bottom: 8px; }
   .flow-tall { display: block; max-width: 400px; }
   .flow-tall .flow-t { font-size: 18px; }
   .flow-tall .flow-s { font-size: 16px; }
-  .flow-tall .flow-settled, .flow-tall .flow-onward { stroke-width: 0.9; }
+  .flow-tall .flow-settled, .flow-tall .flow-onward { stroke-width: 0.7; }
   .hero-intro .intro, .hero-links, .verdict-answer, .verdict-source,
   .analyzer .proof-number, .proof-text, .approach, .shortfall,
   .feeds-intro, .feeds-record, .dashboards h2, .dashboards-lead, .dashboards-text, .dashboards-links, .review-before, .review-after,
