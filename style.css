@@ -253,7 +253,7 @@ h3 { margin-bottom: 8px; }
 .feeds { margin-top: 136px; align-items: start; row-gap: 32px; }
 .feeds-intro { grid-column: 1 / span 5; }
 .feeds-intro p { margin-top: 16px; }
-.feeds-record { grid-column: 7 / -1; margin: 0; }
+.feeds-record { grid-column: 8 / -1; margin: 0; }
 .feeds-record div { display: grid; grid-template-columns: 180px minmax(0, 1fr); column-gap: 24px; align-items: baseline; padding-block: 16px; }
 .feeds-record div + div { border-top: 1px solid var(--rule); }
 .feeds-record dt { font-size: 32px; font-weight: 700; font-stretch: 82%; line-height: 1.1; }
